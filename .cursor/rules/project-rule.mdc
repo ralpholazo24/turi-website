@@ -1,0 +1,236 @@
+---
+alwaysApply: true
+---
+
+# **📄 PRODUCT REQUIREMENTS DOCUMENT (PRD)**
+
+## **Project: Turi – Product Website**
+
+## **Tech: Next.js (App Router) + TailwindCSS**
+
+---
+
+# **1. Goal**
+
+Create a minimal, fast, clean product website for the mobile app **Turi – Task & Turn Tracker**.
+
+Website must include:
+
+- **Home page**
+- **Privacy Policy**
+- **Terms of Service**
+
+Design should mimic the **gradient card style, rounded shapes, icons, and clean spacing** seen in the app screenshots.
+
+---
+
+# **2. Tech Requirements**
+
+- Use **Next.js 13+ App Router**
+- Use **TailwindCSS**
+- Mobile-first layout
+- Light mode only
+- No backend needed
+- SEO metadata included
+
+---
+
+# **3. Routes**
+
+### **/** – Home page
+
+### **/privacy** – Privacy Policy page
+
+### **/terms** – Terms of Service page
+
+---
+
+# **4. Design Direction (match the screenshots)**
+
+Use visual cues from the screenshots:
+
+- Large headings with strong weight (similar to “Groups” text)
+- Rounded gradient cards (orange, blue, pink-purple)
+- Very clean white background
+- Soft drop shadows
+- Simple recognizable icons (Heroicons or Lucide okay)
+- Rounded buttons
+- Plenty of spacing
+- Small icons inside circles mimicking the app’s style
+
+---
+
+# **5. Home Page Requirements**
+
+### **Sections**
+
+#### **A. Hero**
+
+- Large title: **“Turi – Task & Turn Tracker”**
+- Subtitle: **“A simple way to track tasks and whose turn it is — perfect for any group.”**
+- One large gradient card that visually mimics the app’s group cards (using Tailwind gradients).
+
+#### **B. Features**
+
+3–4 feature cards styled similarly to app task cards:
+
+- Local-only storage
+- Automatic turn tracking
+- Simple grouped tasks
+- No sign-in required
+
+Each card uses a small icon + text.
+
+#### **C. How it Works**
+
+Horizontal or vertical steps:
+
+1. Create a group
+2. Add members
+3. Add tasks (daily / weekly / monthly)
+4. Turi rotates turns automatically
+
+Use minimal illustrations or icons.
+
+#### **D. Download (placeholder)**
+
+Since app is not live yet:
+
+- “Coming soon to the App Store”
+- Placeholder button/badge
+
+#### **E. Footer**
+
+- Links: Home, Privacy, Terms
+- Small brand text “© Turi”
+
+---
+
+# **6. Privacy Policy Page**
+
+Simple, readable layout.
+
+Section headers:
+
+- Introduction
+- Data We Collect
+- Anonymous Analytics
+- Data We Do Not Collect
+- Contact Email ([support@example.com](mailto:support@example.com) placeholder)
+
+---
+
+# **7. Terms of Service Page**
+
+Basic, readable layout.
+
+Sections:
+
+- Use of App
+- Data Ownership
+- Liability Limitation
+- Contact
+
+---
+
+# **8. Components to Build**
+
+### **1. GradientCard**
+
+Props:
+
+- `title`
+- `subtitle?`
+- `icon?`
+- `children`
+
+Tailwind example:
+
+- `rounded-3xl`
+- `p-6`
+- `bg-gradient-to-r from-orange-500 to-red-500`
+- or blue / purple gradient variants
+
+### **2. FeatureCard**
+
+Smaller version of GradientCard, no large background icon.
+
+### **3. NavBar**
+
+Simple top links aligned right.
+
+### **4. Footer**
+
+Simple centered layout.
+
+---
+
+# **9. Tailwind Colors & Gradients**
+
+Use gradients inspired by the screenshots:
+
+- Orange → Red
+- Blue → Cyan
+- Pink → Purple
+
+Examples:
+
+```
+bg-gradient-to-r from-orange-500 to-red-500
+bg-gradient-to-r from-blue-500 to-cyan-500
+bg-gradient-to-r from-fuchsia-500 to-purple-500
+```
+
+---
+
+# **10. Typography**
+
+- Use **Inter** or **SF Pro** if available
+- Bold for headers
+- Regular for body
+- Large spacing (mt-4, mt-6)
+
+---
+
+# **11. Deliverables**
+
+- Fully functional Next.js + Tailwind project
+- Clean, minimal code
+- Home, Privacy, Terms pages implemented
+- Components: GradientCard, FeatureCard, Navbar, Footer
+- Mobile-friendly + responsive
+- SEO metadata for each page
+- Ready to deploy to Vercel
+
+---
+
+# **12. Content (copy to use)**
+
+### **Home**
+
+**Title:**
+Turi – Task & Turn Tracker
+
+**Subtitle:**
+A simple way to track tasks and whose turn it is — perfect for any group.
+
+**Feature Text:**
+
+- Local-only data.
+- Easy task and turn automation.
+- Designed for families, couples, housemates, and small teams.
+- No accounts or sign-ins required.
+
+---
+
+### **Privacy Policy**
+
+(Use the short policy you already approved earlier.)
+
+---
+
+### **Terms of Service**
+
+(Use the short terms you already approved earlier.)
+
+---
